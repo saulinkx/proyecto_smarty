@@ -1,0 +1,10 @@
+# Archivos generados por Smarty (no versionar)
+templates_c/
+cache/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de config con secretos (si los creas)
+.env
