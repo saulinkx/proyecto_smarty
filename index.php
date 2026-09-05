@@ -21,4 +21,7 @@ switch ($page) {
     case 'about':
         $controller->about();
         break;
+    case 'welcome':
+        $controller->welcome();
+        break;
 }

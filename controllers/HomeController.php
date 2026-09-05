@@ -38,6 +38,16 @@ class HomeController
         $this->render('about.tpl', $data);
     }
 
+    public function welcome()
+    {
+        $data = [
+            'title' => 'Bienvenidos',
+            'description' => 'Página de bienvenida para los usuarios que deseen conocer nuestros servicios'
+        ];
+
+        $this->render('welcome.tpl', $data);
+    }
+
     // Método auxiliar para pasar datos y mostrar plantilla
     private function render($template, $data = [])
     {

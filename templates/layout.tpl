@@ -14,6 +14,7 @@
         <nav>
             <ul>
                 <li><a href="index.php">Inicio</a></li>
+                <li><a href="index.php?page=welcome">Bienvenida</a></li>
                 <li><a href="index.php?page=about">Acerca de</a></li>
             </ul>
         </nav>
